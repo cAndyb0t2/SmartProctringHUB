@@ -1,0 +1,5 @@
+name,email,password
+Alice Example,alice@example.org.in,alicepass
+Bob Duplicate,test.user@skit.org.in,bobpass
+Charlie New,charlie@skit.org.in,charlie123
+Chirag KH,chiragkh.cse@skit.org.in,chiragpass

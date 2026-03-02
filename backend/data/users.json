@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Test User",
+    "email": "test.user@skit.org.in",
+    "password": "$2a$10$2epulNzhcl6sLsnDOmVU2OMDG1zfsSV1KMuDHAooQ7R8pR.4RhG1e",
+    "role": "admin",
+    "isActive": true,
+    "createdAt": "2026-02-18T16:42:14.022Z"
+  },
+  {
+    "name": "Admin User",
+    "email": "admin@skit.org.in",
+    "password": "$2a$10$gNsu97L0X1pxHHrT/YO31eBvyshHiLQUVvLAE0sirRcm2CKnGXCQ2",
+    "role": "admin",
+    "isActive": true,
+    "createdAt": "2026-02-18T17:34:46.289Z"
+  },
+  {
+    "name": "Chirag KH",
+    "email": "chiragkh.cse@skit.org.in",
+    "password": "$2a$10$8ie0NMTqwXmkmjnWsRbv4.fbD5n6oSQuAnyvaQxOtB56ISTSczYkq",
+    "role": "student",
+    "isActive": true,
+    "createdAt": "2026-02-18T17:38:13.122Z"
+  }
+]
